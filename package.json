@@ -75,7 +75,10 @@
     "fast-uri": "3.1.9",
     "qs": "6.16.1",
     "archiver-utils": {
-      "glob": "14.0.2"
+      "glob": "14.0.6"
+    },
+    "@hey-api/shared": {
+      "cross-spawn": "7.1.2"
     }
   }
 }
