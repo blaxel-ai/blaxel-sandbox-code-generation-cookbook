@@ -70,12 +70,12 @@
     "vitest": "^4.1.12"
   },
   "overrides": {
-    "js-yaml": "4.3.2",
+    "js-yaml": "4.3.3",
     "hono": "4.13.26",
     "fast-uri": "3.1.9",
     "qs": "6.16.1",
     "archiver-utils": {
-      "glob": "14.0.6"
+      "glob": "15.0.20"
     },
     "@hey-api/shared": {
       "cross-spawn": "7.1.2",
